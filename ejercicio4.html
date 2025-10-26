@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .sec{
+            padding: 50px;
+            margin: 20px;
+        }
+        *{
+            text-align: center;
+        }
+    </style>
+    <script>
+        function color(){
+            const seccion = document.querySelectorAll('.sec');
+
+            seccion.forEach(index => {
+                index.style.backgroundColor = 'gold';
+            });
+        }
+    </script>
+</head>
+<body>
+    <section class="sec"></section>
+    <section class="sec"></section>
+    <section class="sec"></section>
+    <br>
+    <input id="btn" type="button" value="Cambiar Color" onclick="color();">
+</body>
+</html>

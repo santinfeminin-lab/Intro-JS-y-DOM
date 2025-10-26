@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        section{
+            display: flex;
+        }
+        *{
+            padding: 20px;
+            text-align: center;
+            justify-content: center;
+        }
+        p{
+            font-size: 50px;
+        }
+        section input{
+            margin-left: 20px;
+        }
+    </style>
+    <script>
+        var contador = 0;
+        function Contador(valor){
+            if(document.getElementsByClassName('btn').value == 'Aumentar'){
+                contador += valor;
+            }else{
+                contador -= valor;
+            }
+            document.getElementById('text').innerText = contador;
+        }
+    </script>
+</head>
+<body>
+    <h1>Contador</h1>
+    <br>
+    <p id="text">0</p>
+    <br>
+    <section>
+        <input class="btn" type="button" value="Disminuir" onclick="Contador(+1);">
+        <input class="btn" type="button" value="Aumentar" onclick="Contador(-1);">
+    </section>
+</body>
+</html>

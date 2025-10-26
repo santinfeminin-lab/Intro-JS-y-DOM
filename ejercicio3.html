@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        img{
+            width: 150px;
+            height: auto;
+        }
+        input{
+            position: absolute;
+            top: 200px;
+        }
+    </style>
+    <script>
+        function Img(){
+            var text;
+            const imagen = document.querySelector('img');
+
+            if(document.getElementById('btn').value == 'Aparecer'){
+                text = 'Desaparecer'
+                imagen.style.display = ''
+            }else{
+                text = 'Aparecer'
+                imagen.style.display = 'none'
+            }
+
+            document.getElementById('btn').value = text;
+        }
+    </script>
+</head>
+<body>
+    <img src="img/Gemini_Generated_Image_fbrfgxfbrfgxfbrf.png" alt="Fantasma">
+    <br>
+    <input id="btn" type="button" value="Desaparecer" onclick="Img();">
+</body>
+</html>

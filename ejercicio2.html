@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function CambiarColor(){  
+            const parrafos = document.getElementsByClassName('nota')
+            for (var i = 0; i < parrafos.length; i++) {
+                parrafos[i].style.color = 'green';
+            }
+
+        }
+    </script>
+</head>
+<body>
+    <p class="nota">Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum natus iste, molestias corporis consequatur modi molestiae debitis ut dicta velit ad blanditiis exercitationem minima perspiciatis adipisci consequuntur rerum officiis nulla!</p>
+    <p class="nota">Ullam error aut reprehenderit magni iusto sed culpa nulla. Voluptas praesentium, repudiandae incidunt ad eius quod quidem corporis quaerat optio, quam, facere itaque rerum facilis temporibus nostrum quasi soluta eveniet.</p>
+    <p class="nota">Architecto illo non alias aspernatur minima eaque harum maxime magnam. Autem suscipit maxime incidunt neque nisi minima consectetur dolor, dolores, aut doloribus libero rerum. Tenetur modi culpa repellat molestias quo!</p>
+    <br>
+    <input type="button" value="Cambiar color" onclick="CambiarColor();">
+</body>
+</html>
